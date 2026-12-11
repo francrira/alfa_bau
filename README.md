@@ -14,7 +14,7 @@ I planned, built and deployed it, and I run it in production on a self-managed L
   - a Content-Security-Policy with hashed inline scripts and HSTS
   - blocked `.git` and `.env` paths, and no directory listings
   - 301 redirects from the old site's URLs
-- **Automated browser tests:** 26 Playwright tests cover every route and internal link, mobile navigation, filters, form validation, both languages, security headers, and layouts at 320–1440 px.
+- **Automated browser tests:** 38 Playwright tests cover every route and internal link, mobile navigation, filters, form validation, both languages, legal pages, search and social metadata, security headers, and layouts at 320–1440 px.
 - **Privacy and accessibility:** fonts are self-hosted, there are no third-party trackers or embedded maps, and images are responsive WebP. The site has a skip link and visible keyboard focus, respects reduced-motion settings, and keeps its content readable without JavaScript.
 
 ## Architecture
